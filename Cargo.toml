@@ -1,0 +1,16 @@
+[package]
+name = "image-classifier"
+version = "0.1.0"
+edition = "2024"
+authors = ["Cody Nhan Pham <nhanp@wustl.edu>"]
+keywords = ["image", "classifier", "search", "embedding", "nearest-neighbor"]
+description = "A simple yet versatile image classifier using fastembed and hora search"
+license = "Apache-2.0"
+
+[dependencies]
+anyhow = "1.0.98"
+bincode = "2.0.1"
+clap = {version = "4.5.40", features = ["derive"]}
+fastembed = "4.9.1"
+hora = "0.1.1"
+instant-distance = "0.6.1"
